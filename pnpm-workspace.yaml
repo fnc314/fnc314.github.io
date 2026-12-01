@@ -13,7 +13,7 @@ allowBuilds:
 catalogMode: "strict"
 catalogs:
   dependencies:
-    "@iconify/json": 2.2.563
+    "@iconify/json": 2.2.564
     "@iconify/tools": 5.0.14
     "@iconify/types": 2.0.0
     "@iconify/utils": 3.1.7
@@ -42,7 +42,7 @@ catalogs:
     "@eslint/eslintrc": 3.3.7
     "@eslint/js": 10.0.1
     "@genesiscommunitysuccess/custom-elements-lsp": 5.0.3
-    "@iconify-json/simple-icons": 1.2.104
+    "@iconify-json/simple-icons": 1.2.105
     "@iconify/unplugin": 0.1.8
     "@lit-labs/cli": 0.6.6
     "@lit-labs/cli-localize": 0.2.2
@@ -98,7 +98,7 @@ catalogs:
     jiti: 2.7.0
     json-to-ts: 2.1.0
     lit-analyzer: 2.0.3
-    node: runtime:26.13.0
+    node: runtime:26.14.0
     postcss: 8.5.34
     postcss-html: 2.0.0
     postcss-lit: 1.4.1
@@ -123,7 +123,7 @@ catalogs:
     stylelint-plugin-rhythmguard: 3.20.1
     stylelint-plugin-use-baseline: 1.5.0
     stylelint-prettier: 5.1.0
-    stylelint-use-nesting: 6.0.2
+    stylelint-use-nesting: 7.0.0
     svgo: 4.1.0
     ts-lit-plugin: 2.0.2
     ts-node: 10.9.2
@@ -156,8 +156,8 @@ catalogs:
     vitest: 4.1.11
     web-component-analyzer: 2.0.0
   functionsDependencies:
-    firebase-admin: 14.3.0
-    firebase-functions: 7.3.2
+    firebase-admin: 14.5.1
+    firebase-functions: 7.4.0
   functionsDevDependencies:
     firebase-functions-test: 3.5.0
   overrides:
@@ -187,7 +187,7 @@ linkWorkspacePackages: "deep"
 lockfile: true
 loglevel: "debug"
 minimumReleaseAge: 0
-nodeVersion: "26.13.0"
+nodeVersion: "26.14.0"
 packages:
   - "configs/custom-elements-manifest"
   - "configs/eslint"
