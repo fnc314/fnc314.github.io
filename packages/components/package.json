@@ -41,7 +41,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.28.0",
+      "version": "12.29.0",
       "onFail": "warn"
     }
   },
@@ -61,7 +61,7 @@
   "license": "ISC",
   "main": "./dist/@fnc314.packages.components.js",
   "name": "@fnc314/packages.components",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "private": true,
   "repository": {
     "type": "git",

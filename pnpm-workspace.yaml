@@ -14,7 +14,7 @@ allowBuilds:
 catalogMode: "strict"
 catalogs:
   dependencies:
-    "@iconify/json": 2.2.567
+    "@iconify/json": 2.2.568
     "@iconify/tools": 5.0.14
     "@iconify/types": 2.0.0
     "@iconify/utils": 3.1.8
@@ -56,7 +56,7 @@ catalogs:
     "@skillit/typedoc": 2.0.4
     "@types/eslint": 9.6.1
     "@types/fs-extra": 11.0.4
-    "@types/node": 26.6.11
+    "@types/node": 26.6.12
     "@types/wordcloud": 1.2.2
     "@typescript-eslint/eslint-plugin": 8.75.0
     "@typescript-eslint/parser": 8.75.0
@@ -70,6 +70,7 @@ catalogs:
     "@wc-toolkit/module-path-resolver": 1.0.1
     "@wc-toolkit/type-parser": 1.4.1
     "@web-types/lit": "2.0.0-3"
+    "@web/dev-server-esbuild": 2.0.1
     "@web/test-runner": 1.0.1
     "@web/test-runner-playwright": 1.0.2
     "@webcomponents/webcomponentsjs": 2.8.1

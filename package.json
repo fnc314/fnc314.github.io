@@ -15,7 +15,7 @@
   "types": "./dist/out",
   "main": "./dist/vite/production/assets/index.js",
   "web-types": "./.idea/web-types.json",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "keywords": [
     "website",
     "homepage",
@@ -136,6 +136,7 @@
     "@wc-toolkit/module-path-resolver": "catalog:devDependencies",
     "@wc-toolkit/type-parser": "catalog:devDependencies",
     "@web-types/lit": "catalog:devDependencies",
+    "@web/dev-server-esbuild": "catalog:devDependencies",
     "@web/test-runner": "catalog:devDependencies",
     "@web/test-runner-playwright": "catalog:devDependencies",
     "@webcomponents/webcomponentsjs": "catalog:devDependencies",
@@ -240,7 +241,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.28.0",
+      "version": "12.29.0",
       "onFail": "warn"
     }
   }

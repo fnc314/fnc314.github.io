@@ -29,7 +29,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.28.0",
+      "version": "12.29.0",
       "onFail": "warn"
     }
   },
@@ -76,7 +76,7 @@
   "main": "./dist/@fnc314.packages.design-tokens.js",
   "module": "./dist/@fnc314.packages.design-tokens.js",
   "name": "@fnc314/packages.design-tokens",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "private": true,
   "type": "module",
   "types": "./dist/types/index.d.ts",
