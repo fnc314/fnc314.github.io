@@ -61,7 +61,7 @@ catalogs:
     "@typescript-eslint/eslint-plugin": 8.75.0
     "@typescript-eslint/parser": 8.75.0
     "@vite-pwa/assets-generator": 2.0.0
-    "@vitejs/devtools": 0.9.1
+    "@vitejs/devtools": 0.9.2
     "@wc-toolkit/cem-inheritance": 1.2.5
     "@wc-toolkit/cem-sorter": 1.0.1
     "@wc-toolkit/cem-utilities": 1.6.0
