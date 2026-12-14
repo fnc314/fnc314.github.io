@@ -503,8 +503,8 @@ catalogs:
       specifier: 2.1.1
       version: 2.1.1
     stylelint-plugin-rhythmguard:
-      specifier: 3.21.0
-      version: 3.21.0
+      specifier: 3.22.0
+      version: 3.22.0
     stylelint-plugin-use-baseline:
       specifier: 1.5.0
       version: 1.5.0
@@ -974,7 +974,7 @@ importers:
         version: 2.1.1(stylelint@18.2.0)
       stylelint-plugin-rhythmguard:
         specifier: catalog:devDependencies
-        version: 3.21.0(stylelint-plugin-logical-css@2.1.1)(stylelint@18.2.0)
+        version: 3.22.0(stylelint-plugin-logical-css@2.1.1)(stylelint@18.2.0)
       stylelint-plugin-use-baseline:
         specifier: catalog:devDependencies
         version: 1.5.0(stylelint@18.2.0)
@@ -10253,8 +10253,8 @@ packages:
     peerDependencies:
       stylelint: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0
 
-  stylelint-plugin-rhythmguard@3.21.0:
-    resolution: {integrity: sha512-Cou7dKQWTqxlJpgOYQVlPSQb2gAh/OdZj4yrsf54FyMrtecjvNu8jOKjL+Hy1tkTCsk/v8civnMDRx94rPkzXQ==}
+  stylelint-plugin-rhythmguard@3.22.0:
+    resolution: {integrity: sha512-QMgwk6mX//ll1HOCRzCxCfaZpCgp0H6klAs3CDTlJA4ja/JbTLZ/K5wqafxU4NgNu3RESrVJDjbO08dTDw6u6w==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -21598,7 +21598,7 @@ snapshots:
     dependencies:
       stylelint: 18.2.0
 
-  stylelint-plugin-rhythmguard@3.21.0(stylelint-plugin-logical-css@2.1.1)(stylelint@18.2.0):
+  stylelint-plugin-rhythmguard@3.22.0(stylelint-plugin-logical-css@2.1.1)(stylelint@18.2.0):
     dependencies:
       known-css-properties: 0.37.0
       postcss: 8.5.34
@@ -23052,6 +23052,7 @@ time:
   lit-html@3.3.3: '2026-05-14T03:55:59.172Z'
   lit@3.3.3: '2026-05-14T03:55:58.007Z'
   material-symbols@0.50.0: '2026-12-04T02:34:19.163Z'
+  node@runtime:26.15.0: '2026-12-07T23:59:59.999Z'
   postcss-lit@1.4.2: '2026-12-05T16:06:58.261Z'
   postcss@8.5.34: '2026-11-27T09:27:17.761Z'
   prettier@3.10.2: '2026-12-03T08:35:33.572Z'
@@ -23071,7 +23072,7 @@ time:
   stylelint-no-unresolved-module@2.6.0: '2026-09-15T17:26:50.864Z'
   stylelint-order@9.0.0: '2026-11-25T12:39:58.743Z'
   stylelint-plugin-logical-css@2.1.1: '2026-11-17T11:18:12.604Z'
-  stylelint-plugin-rhythmguard@3.21.0: '2026-12-01T14:42:17.127Z'
+  stylelint-plugin-rhythmguard@3.22.0: '2026-12-11T07:43:06.272Z'
   stylelint-plugin-use-baseline@1.5.0: '2026-11-24T16:28:29.873Z'
   stylelint-prettier@5.1.0: '2026-11-08T00:40:04.328Z'
   stylelint-use-nesting@7.0.0: '2026-11-29T20:17:05.368Z'

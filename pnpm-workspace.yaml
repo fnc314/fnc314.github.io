@@ -122,7 +122,7 @@ catalogs:
     stylelint-no-unresolved-module: 2.6.0
     stylelint-order: 9.0.0
     stylelint-plugin-logical-css: 2.1.1
-    stylelint-plugin-rhythmguard: 3.21.0
+    stylelint-plugin-rhythmguard: 3.22.0
     stylelint-plugin-use-baseline: 1.5.0
     stylelint-prettier: 5.1.0
     stylelint-use-nesting: 7.0.0
