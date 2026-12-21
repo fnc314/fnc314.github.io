@@ -15,7 +15,7 @@
   "types": "./dist/out",
   "main": "./dist/vite/production/assets/index.js",
   "web-types": "./.idea/web-types.json",
-  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
+  "packageManager": "pnpm@12.30.1+sha512.d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9",
   "keywords": [
     "website",
     "homepage",
@@ -231,17 +231,17 @@
     "undici": "catalog:overrides"
   },
   "engines": {
-    "node": "26.15.0",
+    "node": "26.15.1",
     "runtime": {
       "name": "node",
-      "version": "26.15.0",
+      "version": "26.15.1",
       "onFail": "download"
     }
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.30.1",
       "onFail": "warn"
     }
   }

@@ -27,12 +27,12 @@
     "vite": "catalog:devDependencies"
   },
   "engines": {
-    "node": "26.15.0"
+    "node": "26.15.1"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.30.1",
       "onFail": "warn"
     }
   },
@@ -52,7 +52,7 @@
   "license": "ISC",
   "main": "./dist/@fnc314.packages.data.js",
   "name": "@fnc314/packages.data",
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.1",
   "private": true,
   "repository": {
     "type": "git",
