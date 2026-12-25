@@ -86,6 +86,34 @@ export const Projects: CodeRepoData[] = [
       "A custom Gradle Settings plugin written in Kotlin that aggressively reduces boilerplate configuration by automating <pre>Settings.include</pre> invocations for deeply nested, multi-module project architectures.",
   },
   {
+    name: "gradle-build-viewer",
+    tech: [
+      {
+        name: "Kotlin",
+        url: "https://kotlinlang.org/",
+        designToken: "simple-icons:kotlin",
+        popoverContent: "JetBrains' modern JVM languange",
+      },
+      {
+        name: "Mise",
+        url: "https://mise.jdx.dev/",
+        designToken: Icons.Logos.Tech.Mise,
+        popoverContent: "Development Environment Tool Manager",
+      },
+      {
+        name: "Gradle",
+        url: "https://docs.gradle.org/",
+        designToken: "simple-icons:gradle",
+        popoverContent: "JVM Build Tool for Java, Kotlin, Android, and more",
+      }
+    ],
+    url: "https://github.com/fnc314/gradle-build-viewer",
+    siteUrl: "https://gradle-build-viewer.fnc314.dev",
+    repo: "fnc314/gradle-build-viewer",
+    description:
+      "Gradle plugins for self-reporting, aggregating, and serving composite build metadata as JSON.",
+  },
+  {
     name: "fnc314.github.io",
     tech: [
       {

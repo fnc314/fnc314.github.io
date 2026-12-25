@@ -5,9 +5,9 @@ monorepo_root = true
   node = "26.15.1"
   npm = "12.2.3"
   "npm:corepack" = "0.37.0"
-  "npm:vite" = "8.4.5"
+  "npm:vite" = "8.4.6"
   pnpm = "12.30.1"
-  tombi = "1.12.1"
+  tombi = "1.12.5"
   usage = { version = "7.7.0", workflow = "publish-cli.yml" }
 
 [env]
