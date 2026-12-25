@@ -49,7 +49,7 @@
   "scripts": {
     "build:vite": "mise run vite:build:development",
     "build:vite:dev": "mise run vite:build:development",
-    "build:vite:prod": "mise run vite:build:production",
+    "build:vite:prod": "mise run //:sites:portfolio:production",
     "dev": "mise run //:vite:build:development -w -d & mise run //:python:server:start dist/vite/development -p 9999",
     "lint": "pnpm run lint:lit-analyzer",
     "lint:lit-analyzer": "pnpm lit-analyzer",

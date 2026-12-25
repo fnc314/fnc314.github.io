@@ -13,7 +13,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: mise run //:sites:portfolio:production
+      - name: Install Zsh
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y zsh
+      - env:
+          MISE_MINIMUM_RELEASE_AGE: "0s"
+          MISE_OS: "linux"
+        name: Install Mise
+        uses: jdx/mise-action@v5.2.2
+        with:
+          add_shims_to_path: true
+          cache: false
+          env: true
+          experimental: true
+          export_path: true
+          install: true
+          install_args: "--monorepo"
+          minimum_release_age: "0s"
+      - name: PNPM Install
+        run: pnpm install -r --force -w
+        shell: zsh {0}
+      - env:
+          BUILD_ENVIRONMENT: ""
+          NODE_ENV: "production"
+        name: Mise Build
+        run: mise run //:sites:portfolio:production
+        shell: zsh {0}
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           channelId: live
