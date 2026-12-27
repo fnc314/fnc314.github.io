@@ -30,7 +30,7 @@ export const Projects: CodeRepoData[] = [
     description: `A comprehensive suite of tools to manage the entire job application process, from initial research to final offer acceptance, driven in part by AI assistance.`,
   },
   {
-    name: "version-catalogs-builder-gradle-settings-plugin",
+    name: "gradle-version-catalogs-builder",
     tech: [
       {
         name: "Kotlin",
@@ -51,14 +51,14 @@ export const Projects: CodeRepoData[] = [
         popoverContent: "JVM Build Tool for Java, Kotlin, Android, and more",
       }
     ],
-    url: "https://github.com/fnc314/version-catalogs-builder-gradle-settings-plugin",
-    siteUrl: "https://version-catalogs-builder-gradle-settings-plugin.fnc314.dev",
-    repo: "fnc314/version-catalogs-builder-gradle-settings-plugin",
+    url: "https://github.com/fnc314/gradle-version-catalogs-builder",
+    siteUrl: "https://gradle-version-catalogs-builder.fnc314.dev",
+    repo: "fnc314/gradle-version-catalogs-builder",
     description:
       "A convention Gradle Settings plugin orchestrating workspace root auto-discovery, repository defaults, Version Catalog registrations, and composite tool build inclusions across multi-repo and monorepo architectures.",
   },
   {
-    name: "project-collections-gradle-settings-plugin",
+    name: "gradle-project-collections",
     tech: [
       {
         name: "Kotlin",
@@ -79,9 +79,9 @@ export const Projects: CodeRepoData[] = [
         popoverContent: "JVM Build Tool for Java, Kotlin, Android, and more",
       }
     ],
-    url: "https://github.com/fnc314/project-collections-gradle-settings-plugin",
-    siteUrl: "https://project-collections-settings-gradle-plugin.fnc314.dev",
-    repo: "fnc314/project-collections-gradle-settings-plugin",
+    url: "https://github.com/fnc314/gradle-project-collections",
+    siteUrl: "https://gradle-project-collections.fnc314.dev",
+    repo: "fnc314/gradle-project-collections",
     description:
       "A custom Gradle Settings plugin written in Kotlin that aggressively reduces boilerplate configuration by automating <pre>Settings.include</pre> invocations for deeply nested, multi-module project architectures.",
   },
